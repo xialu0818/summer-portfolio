@@ -7,7 +7,7 @@ window.SUMMER_CONTENT = {
       "date": "2026-12-31",
       "description": "一场穿越时间与星海的沉浸式跨年之旅。拨动黄金天文钟，见证黑洞坍缩与星辰绽放，在璀璨烟花中告别 2026，将心愿送往 2027。支持手势交互、实时倒计时与专属心愿分享。",
       "media": "uploads/fe3ddc33-237c-4ddd-8689-7462565b4f92.jpg",
-      "url": "https://github.com/xialu0818/first-second-2027"
+      "url": "https://xialu0818.github.io/first-second-2027/"
     },
     {
       "id": "f032b613-d12b-4123-946c-608bc66212ab",
